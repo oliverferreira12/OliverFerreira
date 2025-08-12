@@ -31,7 +31,7 @@
 ---
 
 ## 📫 Contact
-📧 **Email:** [oliverfferreira12@gmail.com](mailto:oliverfferreira12@gmail.com)
+📧 **Email:** [oliverfferreira12@gmail.com](mailto:oliverferreira203@gmail.com)
 
 ---
 
